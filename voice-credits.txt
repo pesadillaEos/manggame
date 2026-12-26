@@ -1,0 +1,668 @@
+Overwatch • Blizzard Entertainment
+English-language voice clips for a private, non-commercial fan utility.
+Source: https://overwatch.vlviewer.com/characters/
+Season 6, Chasing Shadows / ow2v2s6
+Audio index: https://cdn.vlviewer.com/overwatch/versions/ow2v2s6/revisions/b922385aa9de56aa40349ec49346dd19c81483e94c5f2cb57e093320489791d3/voicelines.json
+Trimmed leading and trailing silence. Normalized voice levels. Mono MP3, 32 kHz, 64 kbps.
+Fields below are file, original category, audio URL.
+
+ana/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/61/61e6c3d5868d68d006cfab0b19d6ead5b889b3cb84bde5036924fccf4ec1a73e.mp3
+ana/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/c0/c0df69dc0815f5d799a5ea68050b630084a3cce2a95b8930afc0e292a12c4585.mp3
+ana/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/c7/c7a5cdcc646ec1f09e1656c192c2fd71afaa9f6a9b490fa308dd38523ea5cf3c.mp3
+ana/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/df/dfac9a87b4d47cdba8a5532e496a192578326beafa805ef5f90f426dbbf77d58.mp3
+ana/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/33/33547c9f20d5ac7804d6b23bc6648a03f9a6f2e268b2687b6a233612db78c30f.mp3
+ana/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/80/80c6f4a83afc796ae20c8c66165191d3cf553bb24f8a6fbb98ecb566510365c4.mp3
+ana/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/bb/bb4b69aec6f0faeaf1cc24361f6848f0f0cfc176a82f2bffbe7c51c919f63516.mp3
+ana/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/c8/c89967f45ffa357922d9e6338aa7c6ac299efcb786fc57953f714af26320d2fc.mp3
+ana/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/44/440228ad8cd9e931b5c3f90f5a2ff6c7ef8384480879c7f46a5a692e63535be8.mp3
+ana/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/8f/8f54b0049818a7b95b6f690982102027316c037c4adefb0f759f96af25b42109.mp3
+ana/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/3a/3a548539ec9e403f6402e86282d600882f16ea78a41d6f5c95c24b68e64f2936.mp3
+ana/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/8f/8fb7e6ecfd4549df55d9bfe671d924ccd87512e3c18879c03fe99e00f95e5722.mp3
+anran/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/ad/ade05f4e00bc607135a399b97f704c8ab8d56a14a82d9f59cf32a1a3d9ad480a.mp3
+anran/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/ab/ab21b5e3ddbbc9e5e1c24ca470b450c60d7c93ad0cab0e41f834bfe6fbe00f29.mp3
+anran/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/1d/1d04d2237f401e0b51b82b73f854e01e72623e1074331afeb3712b0b2a0e5167.mp3
+anran/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/ee/ee4c7938f523c4cf06aa68584781762c09fa11d1bcc806942fc2cf194a3536fa.mp3
+anran/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/95/95892eaf97bc47113fe041143878da6d2a3cee80ac40c49ce72ec8d3e1a73d6b.mp3
+anran/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/67/675de5810565dceb7e260035cbb271217bab0e61b5bc51e383639f11e653aa18.mp3
+anran/rare1.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/cc/cc4f3f3fd28d797fc39b075ee1c142f45b906c9d8ed1a4f65715af30faa05e1b.mp3
+anran/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/b7/b7cae5ccf29730c8d3f577871f391576d7074443840d433e9e76daebb7efd3b3.mp3
+anran/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/6b/6b646c4c64df43ce55c9a6256d433d89ac19c38f1571080b4bb1f6acb21696df.mp3
+anran/special1.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/72/720fe2ca3aceffbe846b4e8f2897c4899b0080e41caeaef9a7daf97482d3185f.mp3
+anran/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/ae/ae815cf2e3d6931c9c6a44a61aa1071a4d48f0d549f87c9ac03a33f959530f2d.mp3
+anran/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/af/af8a4497fe84fed5dcad3de3ddeb2dab60aa70277e194be0ede53a97b34dca74.mp3
+ashe/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/74/7445232eac8492658d627d4a2d1e7fc4418bc8ac651d62cd32259e2607ada978.mp3
+ashe/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/43/43eb3c37abf1e40f64dc77dcec81c38f9ae6ddcc8f44ab8cd2d12688187aeb54.mp3
+ashe/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/47/47125f23a3fbf7b6479a46014e2a5f5412fafa4c9f707b108f41532cb971e5e7.mp3
+ashe/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/9b/9ba9acecbc8fad45c87eaf0c7f07f40651936be67e176af8ce48aadd4ac3a375.mp3
+ashe/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/2e/2e9698589840873e1019e4b1fc0b94d947d9d031044ea9e8b8b3a38966232d9c.mp3
+ashe/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/a7/a7ecc2744f31f03976a2202bc23f0eba66401c6a5e88acbf6878e289a97c035f.mp3
+ashe/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/8a/8a7a2a90ecb70c6f7ba91022ff68474f80d48315ff481f5fab0d0469f33c9a0d.mp3
+ashe/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/d7/d7d0b1c6a0812e80a81e37f6b739bd532afeff0e60a80f54db46331b0b5f3ec5.mp3
+ashe/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/2f/2fac60823f2fd8b025a8c9e085bf98eda257558991ee0ad01b3286ab673e514a.mp3
+ashe/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/e1/e16b8dd2139162d2bd7362c74c33d9878a31c784fc28acaee1767227a099f845.mp3
+ashe/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/3f/3fd8a9beec91eda0ee64cac4fc07a0dc644ee17896f00d7ab3227b0077aad4b0.mp3
+ashe/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/46/462536e74745016ab07799f293fad34372b101d708bf8d6e63768e05d5d1d604.mp3
+baptiste/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/43/433b7494ce2f7463ffe7c28282118707da49be3f0aca819a995274e7991ba8f8.mp3
+baptiste/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/f0/f07266e6e0eb6c8924558f957f9ccafa35707570b7d06cd797eb42991a605ac3.mp3
+baptiste/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/85/85e08656a4c407b88fdf2aab54e1bd7cfa171d89b74cf50ad1d7f2e818ccd46b.mp3
+baptiste/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/28/288b02b2060348bb95b269fe3c2e2cf4870f6ae12591d7cf2f30649fea792b08.mp3
+baptiste/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/32/32d7f0a8797b62321ccd0a0637fd728fcc062d97eefd32170bf8f5de5207d7b0.mp3
+baptiste/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/8d/8dac602bcd086865d707d05577de024a0593aa84a61fdfd9902d2f155115995a.mp3
+baptiste/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/f3/f3c81a4c62e8e26404a5e03e5d98270825b239d6c4e927dcce05e7aac16e7d02.mp3
+baptiste/rare2.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/fb/fba00a8f00e1e635ecd1cf22b2e1c020aa0203319e2f54f610c84b3d9a7d9bc2.mp3
+baptiste/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/22/22f4ad00711efd6b162e87eb6a999d7f6ba546119bd470c8a25070fa41e13cac.mp3
+baptiste/special1.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/fb/fbb3dd418b1b997414f97e55969f3121ad6453419c45b25c1b0e7b1951c9af61.mp3
+baptiste/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/f4/f4b2e02e81c74a50962195b01e3f4c3c73c290751148a0428169e337bb0e1b68.mp3
+baptiste/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/11/1121ed9441a85b7c1017f2fc80ead7565f9030cff94492bfd4cb10baabb9c546.mp3
+bastion/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/19/1958eff8c2896c428cb28dc12c520455ecc31e76e63392d84396d21ba6a7dc41.mp3
+bastion/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/9f/9fc170e3a2a4c920571d8ca1f81fdca66f47acdd99b1de46b8528e97b1db64f3.mp3
+bastion/common3.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/2c/2c71ff780de2aeb06a2180ee18293068d0384404e875cac7d56c6284b5cf948d.mp3
+bastion/common4.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/f4/f4a70ad1b935eae5b5eec9f48c764d24cc672197e805d99991609827fe03c312.mp3
+bastion/common5.mp3	General Communications	https://cdn.vlviewer.com/overwatch/audio/sha256/0e/0ea3dcb25796411079675db686015c762150f42e88a4525a273c6a777d4328b0.mp3
+bastion/common6.mp3	General Communications	https://cdn.vlviewer.com/overwatch/audio/sha256/2b/2be314873d7f0c1c5c00b836030b737d1ecd1fafaa4bb28de499f7a22c9d4494.mp3
+bastion/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/32/32c7b50af7d25ef709bb8c4914fce27c364117dcc3f55f78e3ae5e529de7bafe.mp3
+bastion/rare2.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/90/90a81cd3bd2f503d57994f4cd6fd4395591d7f44279155dc1a628f7932b76558.mp3
+bastion/rare3.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/53/532407b66a17c7c22cdd854cd1a9d4ccee37b059bd242d01a7694d9a3e8e6bd8.mp3
+bastion/special1.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/6d/6dffe81987cfd95e4b93e843f85c98da8334f7282ef40d5b7fdb4c27eaf48363.mp3
+bastion/special2.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/b3/b330b82f29b738e164901c832e4e5ba71c33cc3f932531645a9755730e219214.mp3
+bastion/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/f5/f55e217e5b78e73d98aacae558516af25f39562e409273e640ed7d40fc354302.mp3
+brigitte/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/0f/0f50cb2427b66ec773fff6c73954d53953323cb45c8d1ebeab0965c9f7e108f4.mp3
+brigitte/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/07/07e28540f76701245767a9898d0bdd5796f1ed626e21f993efb184cd350f4d3e.mp3
+brigitte/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/8c/8cfbc58ef984da57b5b6d4fa277e39fb680d1acc7d70821b8cec349667cdd133.mp3
+brigitte/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/fb/fb1c230f87d6397930b3a669fdda1f7f4e305ffd823b75dddec273ca81305ea8.mp3
+brigitte/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/15/155a65ac61cf54565a136e41070dca172def01bb6cec3599b27689e9031a2462.mp3
+brigitte/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/0d/0de739d3cf227fcda6d3aa93bee4c0367a8299727bdf113d069bc657307fbb4b.mp3
+brigitte/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/b2/b2236450661ad5fc637d2b573b7356addefc90777aed4e86d96613100e0bc5de.mp3
+brigitte/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/a9/a98c2443c1c90623e5e7ecbf9aefa6ecb526583e6cd3bfd711cd3a461db3c845.mp3
+brigitte/rare3.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/7d/7d524acf6815935f0fe2095dd45b69b72868d054244005fa10587ad13e1f401a.mp3
+brigitte/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/22/222006ff7e9f8f9c58bc87aea4fd974d0cc1a5be188ed95e48013d832dfdecd7.mp3
+brigitte/special2.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/a6/a630bacfb2759f3b6c22d7d16464873ce18cf1f7dd5286c12452d9f65594d365.mp3
+brigitte/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/1b/1b773f4571d4ca83406d644069341b39ff7d21cf4f9380ddaeb9a142ac8b4b36.mp3
+cassidy/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/3c/3c715d9846f1e84ebaa715fb91b590158bc7a0feea35e2e94f943471525846ce.mp3
+cassidy/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/9b/9b174e37bc11ae35078981d6918b06c0526fdb6a4c2667c6449b2acac1a6adae.mp3
+cassidy/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/c3/c3ed0d3b0a45711a81fce47961099fc970aca2cc31014f1a932232f553ad0374.mp3
+cassidy/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/77/7720470a6ca06a49d594fbff321cd9e2a2e3faa9445605e67cb1f72200918903.mp3
+cassidy/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/27/27f9057270b53fa3d20f5eb4df756063b874f16eb0499fa654741c98af56ea07.mp3
+cassidy/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/bf/bf95fd02fe1191aa0f2c97b9d67a58c417785a79f9fc6cdf6b846b9ba3c51ddc.mp3
+cassidy/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/64/64daa0f6ce42a7e78916547b0864a751836fc5e9683a5dcce6a2d19559ff4d0b.mp3
+cassidy/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/3f/3f0a4b5185f2f1d2bf8278e319fcc5ab20d03ce3ecf4197c1d6bdcd9018f8e99.mp3
+cassidy/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/00/007659805efd3926b2a5a76c46d7db360901af882997bf63ffc30107f46a28ba.mp3
+cassidy/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/09/09382c52ef558c8d7db322913f3a43032736dbd52d6473c7fca52310fe88ee98.mp3
+cassidy/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/99/99ba407023f23bcf2f32df9ec58bf3ef671fb939859e0e531ab73f597fb52735.mp3
+cassidy/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/d2/d22d1737291cfc946bc5652edb6c6bc87f48807601d105b1589ba9c788f07f25.mp3
+dmon/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/47/47812b9136404a588560afc0bd38ff13cedaebc880bdbed8db34bb8357dc2487.mp3
+dmon/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/55/55956f9686724ba17566a6ba6709b25b9d246ef4a18b2f6e8cb3e796f307ba4e.mp3
+dmon/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/ab/ab67a47bdda2e0468eff5dad96838ba004dc23af044a5c574cc91c9265729124.mp3
+dmon/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/60/602ad5e134f279e7d230226aad08d634821e844dea17fc04f84277a26ecb488a.mp3
+dmon/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/c4/c4661c1a3bed4515cdb4ab9817ac6f3f98318074bba2d1560c8a79a673d51d3b.mp3
+dmon/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/34/34f0042eeeab352b1cb53f60628aee355dd4460ee11612109a9a32675f9f9976.mp3
+dmon/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/fd/fd132c8ac5d46023798f917d0c287ff3f02f04702b4b0fd2ab2dc3498cf4d56d.mp3
+dmon/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/2e/2e2982fd6af4fcc8fe26dae17c7b584702ddef696b5344a328f0263ffc95677e.mp3
+dmon/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/0c/0c416895eafd2180b210e3ca8e29ba938fd4f2aa1783c3162a5e9d0d20090a47.mp3
+dmon/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/7b/7b3a7cbe8b242b84d54958ac6f737fb9994272e175986f2964becc6a86e6874b.mp3
+dmon/special2.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/82/82bf2c2b06dbf2993cf84d18d581043df8f0f08d24fa1efd7328c23319e21c18.mp3
+dmon/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/88/88771fd0310bb2fb9c34ec4a5aba154d4b0fa1d783557bfc5a6f5dd84a9a2ce5.mp3
+doctrine/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/b2/b21143997d7d03a54a3c0ef43ef9299a61dfec61e76e32208f8b2ffe4df4497a.mp3
+doctrine/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/6c/6c9b18c3abb98d18f40c98d65034f98aa9ee0079ee450dbd3b2b3ceda5bbe822.mp3
+doctrine/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/6c/6c0e4b2f08a47bb1e7f682f98a81d6c7f4603ecba4b70e24a36fe32502d1e755.mp3
+doctrine/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/a5/a5dc60486bda96eeb9af575a38a28cffc61425c5da0d1d1b8366322ddad378ac.mp3
+doctrine/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/f2/f270d5c598f5e6de92638807edda7b4f6c9526f81dcdbd922aaeaeacd84b70e9.mp3
+doctrine/common6.mp3	Match Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/bc/bce9a31ff7af54f692cf4e5da07e01ef1deb655f636a16a651240d8113acfe52.mp3
+doctrine/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/c8/c81d5978aa65b91f372d68acb803eca3f7342b2ccf778100a68185e693020515.mp3
+doctrine/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/90/90b682445c466fdee1fb83bb2c3011c51caf8d3a64d15fb2f95fac3d1e9dd8a5.mp3
+doctrine/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/8e/8ef76f89f539ee2cfc213b9c23b58c599548af389121b6c7dcf46ce34c790fef.mp3
+doctrine/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/1d/1d1eb44478ccc04d35c34e4ed64fdbf45da528c117e540c9ff13ad7ff167745a.mp3
+doctrine/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/66/66f957cb3e17ebfbd482ea25a8e8f2bc7e812ca979442028d1379f8cea9be806.mp3
+doctrine/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/89/89d20a3e19d6a6c8159cdd5849974eaeeea1144e646bca71107f558796f8c9d7.mp3
+domina/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/2a/2a9514eb7742f382ae31b7c60f537763e58442e7261f90af7f11422b7dc75997.mp3
+domina/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/65/659136e37b9fe9158fd4e790758d77131aa49e6e27b9a16fd04907e974006ebd.mp3
+domina/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/a6/a6e56ef63bab3f6df1d7116eac35c1da068c9840bf5d6d74b48984a5e08fb9f6.mp3
+domina/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/93/93c0078352577c8be546886cb8fc6cae1e08f984d939c6d9e76eb81e8d3973f8.mp3
+domina/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/ab/ab9c5c1bb6597fac068a94f61de987c9d43d4bf993f52289c6ba2274e1167d0c.mp3
+domina/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/44/4477d24d100769ed4ec1445b08cc8d25962209b0bc9718599480d9176d7b821a.mp3
+domina/rare1.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/9d/9d6fee518650bf04eea10831b0e17da195e47debac724e33c7379f84dafad819.mp3
+domina/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/54/5452c4affb4885663bd21a440f3b7d49e806cfa28a82e7d5065ab5f690a9e8fe.mp3
+domina/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/d5/d53c65f9d7d1c57d93dccbab44e3a3b584015f8b3b5f2a380df248f0aba921f4.mp3
+domina/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/ce/cec400c2eb7ba3e98d93c87d8731c14c3cad6128d82d6a6005a95b007195c5ee.mp3
+domina/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/41/4176fdf5a85c5d7cee7c5b57eb90f4117a10a52fa2e9d09d9013927431dff866.mp3
+domina/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/b9/b99ca76fda39ad2f47dc48108c3f42339e4db07990e6676360fbeeefcccc0d11.mp3
+doomfist/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/11/1170fd6f4900f6d23a2f9a2687624d5a03c30a2a11c6b2013b2abddfcc0ea0d5.mp3
+doomfist/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/c3/c31be20b9479d1b7056447e81c9918ea24d2f346d3af08b2ad2127eb15736620.mp3
+doomfist/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/6a/6a9e1edc480516c451b9a2200395e53e2d6423087fbac8283a6b4b44a42670d2.mp3
+doomfist/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/c6/c63a865fcbc85108400776e31bb1528febbf3964a95458692116413374952f05.mp3
+doomfist/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/d0/d0aa2abc6a761b63886b943981414a3ec8bf7dc8637f8aa09dcea1ff95bca440.mp3
+doomfist/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/c5/c517b154252e5d4dec20f17f39efd442adbaa4f43ff6c297092fc1db5a9e71ec.mp3
+doomfist/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/b4/b48d4a7e8d8fa95aa6369daeef587e31ce682b67948b0d88dd8b6148a729e2b2.mp3
+doomfist/rare2.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/3a/3aaae0dfc24fb3253dc4ab558c30e913a8bf5ad07de86f33efac61f230ac151b.mp3
+doomfist/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/51/517c9779671d758ccc076d0f6e0494a56a2074708d54ccbcd8ac34e172dbce2b.mp3
+doomfist/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/32/32a61a6d4fb8f430e1b92f69337bed510a606ee27eeca44272d8672a6e5c1ab1.mp3
+doomfist/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/92/92bd50b0e0f200f7199e049721ff599aaaed41e7a84cd1e716082dec61028a4a.mp3
+doomfist/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/e1/e1a5876edea847647a57ebdc21d8ef310ffbea974ab4b5e87e0d59e0f67b6961.mp3
+dva/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/87/87cb852c50e33ecde0050abda2282cf01302ed395d809a5b56e9e3abf87e1fc0.mp3
+dva/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/97/97bdf3b69ce15bd97266ff1b6946b5448cd97d462d572cc44001463fd1790cd3.mp3
+dva/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/79/79520efcab123acbfa53fb3bbc438b3792d42de8c7a156f1747c6b19055f0a93.mp3
+dva/common4.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/7c/7c6733a1978b0aef3c6edbe5c0d6f65394291a3e08739679c12f57f1861b4150.mp3
+dva/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/e2/e24a1835dad022e5db40039acd4aee6aaf2245b0c46ae58eb1651c54d8dc8707.mp3
+dva/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/d9/d9731876d69b3d037f72f27c5c98ce129af07d16e5a83d7e914cb32034f9dee5.mp3
+dva/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/9f/9fc074569a5168e62c0e5c18c1bfe75459df6fe8e2a697ff245718ce04dbc3c6.mp3
+dva/rare2.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/63/638325c39a4f233af1557099f2ead9aa5d8e715d1480a0c85490e6ea748e8f5f.mp3
+dva/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/62/628bcd3954cafa85b6104d2c2550402ca85fe1bffa9003d0a0fde6ecfddb325f.mp3
+dva/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/26/26527dad638945a30d68c6d4987f1c266ca5ad4adbc0f6c520bba0da50477f1e.mp3
+dva/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/86/869ecffd2701712a9d8c006e4b6e4ee1c9f9c3b3fc33d5f05659f8b064da0a81.mp3
+dva/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/39/39a3713e9e0739797202ddbf6c8fb67dd3c4b9fa2fa43ff37f491f2d8c98e5e4.mp3
+echo/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/b8/b8d39ef45bcec1525bea3af0d5899383cfe27979c1126d7bef11b57bdb93fb83.mp3
+echo/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/6c/6c5e49a1cbae80afafd4e29d82ee3a8f9b08d79ed144e24370c252791573a897.mp3
+echo/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/d9/d9426449c6ed90d94f8ce756a6e1de821bfac1e0cbf3240c445f2a16cc568699.mp3
+echo/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/58/58325d216eef82c6433eca9231bc0525918401fd7a5cd27200bdb8d61c422e8a.mp3
+echo/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/34/34469bbc65030de58cd77278e350e193aad58d27564365c9236e8702e60ee2fc.mp3
+echo/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/fb/fb41a208a4afe5c00a25ed0084e73fd8f362f0d38c97554fa04e6d21aab4ee41.mp3
+echo/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/a7/a7e66ef7f8ba37d3e06131d6cd89c8f18c72ab855c541166edca18acd59e37fc.mp3
+echo/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/de/deb4db870d22b4b4db3790a845429bf322bda0e884c3a877d6177c969d2c1028.mp3
+echo/rare3.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/3c/3c18c5da428619ee5502d9cb5ae2e878c6e08107e64101c9728e8777aaa51503.mp3
+echo/special1.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/30/30d43df7fab45a62518c77be9894aea9b108b276d8602f57dc2c3e8909959ceb.mp3
+echo/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/df/df09b7f1396355527fd5dca90249d2fe544621c09646bf9bed4c440b009493d6.mp3
+echo/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/63/63cdb887f62bb6e538edf196b195c81c2390adee34ae5e402c0f310a99384f90.mp3
+emre/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/c7/c76f4fe86513f592620d272a3e35024d0417f396057f69e780958f4c910703a6.mp3
+emre/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/3c/3cdce9f3304531fe86f8ffbcefaecf42bb575b8a836227b7c0760b4066da7f2f.mp3
+emre/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/52/527bb8f772f155d4a3fd6c053ffa8a10467ea89ab3c8c9ab6349073483d5c81d.mp3
+emre/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/e0/e0f7ca43c640725e8bfef6ad3542e23cc835c783fb20cd0dbca93dc707880945.mp3
+emre/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/93/9380e15ab4442fefceb4e5e2d6330a294fe4675c7ec9908724fa7b6a2c8085d3.mp3
+emre/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/dd/dd9b9b8e8ce27c3f4ab4624ef86127a0ee32d70176c2b70a7b21c132b0ee7ba8.mp3
+emre/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/53/53a34874163ba2d3c095edf033edeb167f558936e17889f9a91a51de3eebf22b.mp3
+emre/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/b3/b3eab2d27d8ec68eb9cd5a899233ab21c8a6d6518218b5c4558b32bd2bd88beb.mp3
+emre/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/54/54f9e1ba40bf3359ee2ff5e17c7f115b443f51110d8edaacc4ce9d10757277f5.mp3
+emre/special1.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/89/89bdfb00eb947c7cfd0942722fc9bcc50bd4e972e0ca358e303a97c90dd82790.mp3
+emre/special2.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/33/335bebb48dc09793e58c1e8fe9c723c279d03a18bf18dd7cc993ab35259c825e.mp3
+emre/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/b4/b459d75d414ae83a6e574e3520ea94031305a2d7e86b12287d889920910159e6.mp3
+freja/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/dd/dd6a429bf2d5d6fba6af674bae7a6e901d9f36bdebd51567fa3c6c9b3edceb3c.mp3
+freja/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/49/494bb4448c0bd53b902ae8a746443b917a785729619b287fea64bd9a76b378fc.mp3
+freja/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/56/568c49de196a30710fecb9584822588848f3accd720a07ae0b44218bf95d26a1.mp3
+freja/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/05/050853b91948513881ae5695d7cd6a399df9ad4a95d3646ef358205776799a36.mp3
+freja/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/05/0576c42a5f470f6a1b1ddd49c76f63b5d939b1c52876a83c576f1c74bad1cfe3.mp3
+freja/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/cb/cb8b024e3e2e318b98dd7f450268716e4b34f7d83e338f26082720441c14cfdd.mp3
+freja/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/9b/9bbb1771f6147003e5baa73e07f130dc690da647ab135cfebb3d4f032858564e.mp3
+freja/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/b4/b4e7204a7408fbd79eb2dfc0ed6a9ee0a9217fcd316d71378b5cc401135102e9.mp3
+freja/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/e9/e9dedcf51bacaa3de9efea5573f787700836150cf3c7fcc0241e645b1204af7a.mp3
+freja/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/b5/b5d668e417e07e303eb5558c5c56dbf3d656c8ad9488059f679434cbc767608a.mp3
+freja/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/91/918134be1c450f67cdb0326cff932f32f66f39a28dab67401162ee951d4589aa.mp3
+freja/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/a5/a56545e09df6b811369e78b0ffabf18d01b9b57c145207496fa682120b977fcc.mp3
+genji/common1.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/72/72db1b93bfa6db8c8f992cdaf092a3fb356b3c6d2854a1f5cd86d51f8d13c853.mp3
+genji/common2.mp3	Start of Match/Spawning	https://cdn.vlviewer.com/overwatch/audio/sha256/91/910885362771670b4504ee2e12667a60efb5160c080eb263a969c84b169f1ba4.mp3
+genji/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/d0/d0c093f3dbc0d631295ea39739f82be5d0fd25db0992faca09a7b98a68e8468c.mp3
+genji/common4.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/97/9735bce207cb3d361467933690d4be9e69284d7968ebdbc40871f0996eb3acfe.mp3
+genji/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/0a/0ace722826e83e2ffbd60a38e0dd8e1ff585fcfd8cf3ef8d07c76ce8ff282c96.mp3
+genji/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/6d/6de79ff7cc9ab39696fa357440b8f57ccb5087b86a08a9435a3e8a1f294ac47e.mp3
+genji/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/b6/b6ddf872e8647317fcb0ab8963b973e9e19e363e8a7b7c000ec1d04eb50ba8c6.mp3
+genji/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/2d/2d5b2e382bbebbda5b2128fd442ed4fa39e138aca596febcaad0bb7a7ab25f2e.mp3
+genji/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/25/2528193458285e4691ee22d51710b0dd0ef67ae7f67d5aea6833ee660fbd8b22.mp3
+genji/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/8c/8c478bedef92fcab119305eeee24bcdd13e699fc7f57d2cbac514c67df1e3c7c.mp3
+genji/special2.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/6b/6b0686d9474b10b7825a239d4a57f9c1c14328fd0c3a74f1dcf1ba32065f3e66.mp3
+genji/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/c7/c767171eaff46052aff47a7ebfe8f58dbd9c004cf96b3e177d897e2e7ff3d5ae.mp3
+hanzo/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/24/247454ca152360051f98078843f372bf3f4f69b351e5e3447b4abcea01510a15.mp3
+hanzo/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/20/2083f5742da20180f8c72886b54745ce1cb231d8e1c0d53fd03f2ba2ccfef066.mp3
+hanzo/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/fd/fddad7faaebae7d9860faa6aa04ebc063d5fd957c74e79b3da40f18d1e0ee94c.mp3
+hanzo/common4.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/e6/e60c86d614b89565452d2267dbee90f414b87ac6650d2f22718ac9be8ef7f07c.mp3
+hanzo/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/5c/5c88ff30919889bd8707839aeedb60ddb79ad8a7bb73f83ea5cc8f18a47d685a.mp3
+hanzo/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/1a/1a71837636819bf69808094e3beeda4c75d0f33f595713fb9ffee408490d72db.mp3
+hanzo/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/bc/bcf5ac22a6d9c75b7f33c09f88aabed91830e27b14b8272469ff34fdcc35377c.mp3
+hanzo/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/7d/7d13477fc09e9f95db368a110ae451cc9bd19fb1d8fb8a0ac5ab43b96de55e60.mp3
+hanzo/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/42/42e4aecf19e4d622d6380b7b29f3a869dc359b45a27623603885ff2cf486e4a9.mp3
+hanzo/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/16/166f9491ddaa3c6a346228859a413751a7dfdeae93d2c74e5378ec3b69bf9bb0.mp3
+hanzo/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/ef/efb0ea30ca0dd10b9e805fccd5468c4127ce9b9bac7e2500ea44f1eefa24c300.mp3
+hanzo/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/b0/b032c457125b807356844e13a16591d3b545badf08964a52da5f31fef3a0e41c.mp3
+hazard/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/5c/5cd4a288dfb013b6bb551949375cfb48dd1d56e42d4943aa6eed69a4e61ee4e7.mp3
+hazard/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/50/50c8571cc6be23e3a129c72cc6175ee196fb858d192aa51ab8833bdce61547b7.mp3
+hazard/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/71/71b702586eae2d0123d95e5280ecf2b3a12af363eccfd09f731be35c0d703855.mp3
+hazard/common4.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/02/029947bcd09a80ac2522c793ce61fcf80be794bf19da46808abe50b52528365a.mp3
+hazard/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/ea/ea68a6e2df752e69a661f1f650c3ce8ff0bfbd40c16aaa2a36c0c312e3348a36.mp3
+hazard/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/f9/f963f04863d23907fe121d427f17e465aa750ea4a1a6b5f0cb57134a97c7b086.mp3
+hazard/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/a7/a78df3610b9462cf311e65b15b017b6e548279eb591a1387d1ceb00deb9b5725.mp3
+hazard/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/61/61c736cd50a6aa0e9b8dbc85eb95bcd9bfb1422b2a93a30966cc0e5bbc511b36.mp3
+hazard/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/54/5473ebc784f8104784be7d0445e191aee5f073686a6f888d98332abd770781ff.mp3
+hazard/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/73/730ad858d7210d97921fa744fa0fa73f9e4e75cefb1c1c51a397ce20feb83338.mp3
+hazard/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/87/87d417595900261d75b29c6409c70f442f9c1076875a67246e72af475eb0d7cb.mp3
+hazard/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/aa/aa5a78e79f51c85b5ac967b73954d022a4bda50e9fa16ec6dbc22cd9475d4f0d.mp3
+hudson/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/da/dae7464f8cbe20b1dc3d0d399d33b3c12181437765cc0fb209aa9491b8be46a7.mp3
+hudson/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/fd/fda76bd94381c03141203cb2b923018d47b2f1ff9b3eb6da0b1fbfa79c1be400.mp3
+hudson/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/37/37a195589f7992218d7066656ba5028719154eca2ff4e80417402547263f4616.mp3
+hudson/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/7c/7c7c57798eaf6ad2909b80ad5f22b616aad84125ac7d861935d90351cfe88cc4.mp3
+hudson/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/95/9509340b7b3775dff2099314cfc2cc6a84630407d6a24a77550cc72dff60e634.mp3
+hudson/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/37/37b4a64e0aef48f5fcd4c453e48f1ef70a1f8afb4b5e41167da5fb137c6b46c0.mp3
+hudson/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/0c/0cc8169ac33a86c0fca76f7026150a50269db193a9c12dcdf225b9f0692e478a.mp3
+hudson/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/7f/7f79ec7d3c8f196b6ebc74e953116ed998694d80a43c246472931f960bc31c75.mp3
+hudson/rare3.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/62/62f5e36b211c1c330780b84215c5c93e1407980e49c8a70404b012916032add2.mp3
+hudson/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/7d/7d04fcedb62829e75b2cc328bb88db9918476dc2d774907c18c9f15461325bd4.mp3
+hudson/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/59/599aab8422e91ba674c4a3a4dec55143ee423dd5a295983612525c412934744d.mp3
+hudson/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/39/39ee2096499ab1b6e30fdbcbba4f601edd98982e4971bcf5a9b1408f1700676d.mp3
+illari/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/1a/1a802417742fd5a49de2668e5f5def630e433bbab729468266d767eaa2f668b7.mp3
+illari/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/ac/ac3db2c499f7ca05a963326ffd07ef53edf57e8c234d5216aa22ebfa0076ff50.mp3
+illari/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/39/3962e55ca805cc109ec81f7ce0ea0399e3f112c684e48526c87a11701ba72217.mp3
+illari/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/22/222da8138a7821c061c0eaa43584ab182d9d15853c2d7bf4ccd239a80cbdd0e2.mp3
+illari/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/e0/e0e75b8134dc7923178967e1fd76794a489a0fba754865828c4367e5fbf401fc.mp3
+illari/common6.mp3	Match Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/78/78b2f81373eb4adedc0c7efef4bd8e8437c4031dc4338a6399819e9aae1d4d8d.mp3
+illari/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/5d/5d6c480a7c377362e69bd9560a35f14ab876b87e86920b7b8cc6b509b2e3a149.mp3
+illari/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/e3/e365a165199c33b564b9266e279cef91bb392a17f8e30978251ebd92ce1ea141.mp3
+illari/rare3.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/0f/0f3072790c7a974398c396a4419a4fa63df66cb31d0f47c92c567e8e3cc8b105.mp3
+illari/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/61/6168e657e3d91dcdb8e32177188dc7b181f3ef27c27af2df786628a9ce821284.mp3
+illari/special2.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/76/76ab343246bdfc24294269e220d96d4afdb82dbbda66dc14a08b3a02b2f1a5ed.mp3
+illari/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/a4/a48b20151cd518dfc6b3a20566808b031aebbaf9f0ec2391b2299e6ac4fb56fa.mp3
+jetpack-cat/common1.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/5a/5a0123debcee255b9791ceda78aa92c7240df230d8d254ad08d056658e5d9422.mp3
+jetpack-cat/common2.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/c8/c8cf2f50cfb85584c3c43ca00e6db21cef94a387734f2c508854565aa17ea0af.mp3
+jetpack-cat/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/c7/c723cfd37ec2a531cac55f30b57daa22501dba5c1e76705fe9b9ada67ae88295.mp3
+jetpack-cat/common4.mp3	Match Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/0f/0f4ec9e56b325fdaaa764cd9d83b0b3c8ee63b4cbd17e016a2e183d31b3a8571.mp3
+jetpack-cat/common5.mp3	Match Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/65/65cbfecf11bbdb5145b98fbde4804c0e87e6ff094a09717c5cb4dd0a15f103ab.mp3
+jetpack-cat/common6.mp3	Match Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/de/de41a6dbaa7c4d92affd2d8415ba135d34f127622f046395a1098a088afe5225.mp3
+jetpack-cat/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/7b/7bb9044aea53386ee7a13b4e4c8155bdd64ed99b3aef691ed26d6bca838c9d76.mp3
+jetpack-cat/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/4c/4cbef11cad49874b6d3a957427e41ff1ec76935d166c812ca4e0cbb4806c5e54.mp3
+jetpack-cat/rare3.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/00/00453a3081a4433df80ecdbda890e07c49e7ad3722e4e58cdec83f5489d33453.mp3
+jetpack-cat/special1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/24/2429661dd68fd944f6eb741361ce36290b2a83943cb9591250e0f6f2e3b80f60.mp3
+jetpack-cat/special2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/40/4087df778aa540a480cc543171245329774c1dd63238b1dbe577ec78a645b221.mp3
+jetpack-cat/special3.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/f6/f614b4bf6f0d81de9443e73e3bf0fc10e83f2d9021d91fe3df3574e27a2d3f48.mp3
+junker-queen/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/fc/fcf86e3b563063ed51afede57e9b85f84778f246345f0e32da8d58610f665940.mp3
+junker-queen/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/20/206f19fe2a42854ecf704801a93a85d2d88f0e13cb616739a9e85b3dbe9a5f21.mp3
+junker-queen/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/f1/f135c8a285815d8ad4c6320dd3b716a2f8f1021c405075d7772b01d6c96a4f24.mp3
+junker-queen/common4.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/80/8003bd191a24a19b67fa66a10ece374afc662b127811cb6216627d1434257fdd.mp3
+junker-queen/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/0d/0d9be25369ce229ae41c300e9f3c4eaaf68b94c91a20c20238cb4a7d72dacd2b.mp3
+junker-queen/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/c3/c3a97c008f6e10846651135c531db0010cc757ebc35149bf0ca3f38986bad06f.mp3
+junker-queen/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/e9/e92164bd9bb09a4c3b8329dea3ff63b95ae7db3edccec03383bdf2cc9f96d851.mp3
+junker-queen/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/3f/3fb14f1d5d336771bb84ed03280333a1ebedd0a76033790d005f4a5bae6cd3a5.mp3
+junker-queen/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/ba/bad7e2355fcb904b9f5a876af5b44ca008f9a0024a3e441dcb8d4bab993c0323.mp3
+junker-queen/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/82/82c96a9327582789094d7469fb5f79461983b65fb86d3f8cb2159f1d1468620d.mp3
+junker-queen/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/d6/d604183bffeead3d676d87851ea76f3aed5aedabae63e3690bf887bb93b5d3ee.mp3
+junker-queen/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/ae/ae592ac7eedeadfe6a0e7cf4ef76842e26e2d377654077aab987fa8aada6a33f.mp3
+junkrat/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/9a/9a78ed47b285e4d535cdb78a422d267cae4e0444d92bb5bb8a611e01a7a5440e.mp3
+junkrat/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/7d/7d57011ef0c99191d41f78c7b10f29b5f01f00dadc48cc35621daeb01f41b664.mp3
+junkrat/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/5b/5b9c27e9864c30df2f56d22d9a3fec261059f90e3db1151c456957c1f343ee08.mp3
+junkrat/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/a0/a0f12bf819e3fea13fee0bce0fe253de7dae0acb8bf984dcf605a3b1db9d807f.mp3
+junkrat/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/33/33377490a5e7d6531735edb373adc7ba2278fdbaaf4fe27f0db658ff308fa84b.mp3
+junkrat/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/12/1263f0bbdf986e443774477f9d721ef14356b87a3bd1a7d6bf505fa3b86c7ffb.mp3
+junkrat/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/8a/8aaa506fc82cedb0c05f72a6414cd9483ed762623bfa26076e01d414ac65192d.mp3
+junkrat/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/42/428e10a94a23d71abfa23d889da0d06c0aaf95c5beeb91ab38640bd0987ab3c8.mp3
+junkrat/rare3.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/69/69885fa03c8df1531d200799dff21f6ad1a0c9230d8ba79f9fe798e54a2d756e.mp3
+junkrat/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/17/1784e609e32e4d86656ab8909db8963aa84b89d706a87d13ac6c5d6b1e5a4242.mp3
+junkrat/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/75/75f954f871edd9ff0823ef18e2c5f35665565a654159d5d695bc03c045057bf4.mp3
+junkrat/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/17/17efe9940ae3053fbdb6d195875a44dc1ac59c2dffcb83bd88a9b2f6939509ff.mp3
+juno/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/6f/6fb2c9d2da6b670d1d5b0be0dca7d3062cb819ff2795434730234a233f143550.mp3
+juno/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/77/775fa24a7cf3f3b80445e8e0bc568b0eb94971b7fdab8cadf7819a55f1c12576.mp3
+juno/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/cd/cd72b3d9c9bc362964d7f594822ebb4a4c3c6efea7655df1d4c33d90458384b7.mp3
+juno/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/cb/cbf640a6fff85542e143191a44ea2c2d966560a993f153653cf79db6654661b3.mp3
+juno/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/9a/9a47d8ad04296d3aa152786e7b26844c93057c32c9abd0a905c0ca04678863f5.mp3
+juno/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/93/93e909d91109c1d73ca5dd32761b29991b35b9b13f0944e7c9a7e92856e35f5e.mp3
+juno/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/43/43480f65364c0a9f25e2421d0e3887d4ccfcaa2531b8a81575dbfb858996c2b3.mp3
+juno/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/98/9818a4dc8d6d4957b6865acf962b0dad4deafeb66901a3221ae99a44de4887a9.mp3
+juno/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/ad/adbced9a024d5182cffc0314180028272559b49fe4f1c4e86fca24aed05c5d68.mp3
+juno/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/4b/4b9a5dbe22ba79402b7092b36ff48e9b27af7956decb29527b2e490ea75326ed.mp3
+juno/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/ed/edd5ae4b13b7a312b6b9924a57534bb43c00a69755080289d6817e681d05fbba.mp3
+juno/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/30/3023cf79159ded30f92f214dad78e0aa303eb7ff3ec5103e671fcf48cebeaef8.mp3
+kiriko/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/bd/bd703111eb46c4c44ab3a39e5647e1c396085cf4ba44e7fd62b86b6be107ffa8.mp3
+kiriko/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/03/03fcaac36229aa0cf1adb82580b5d543d5de390e598b427d8d1cd245e5551854.mp3
+kiriko/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/76/7633e24087df0e6bed0e4aaf7a8c8f1ace92cea879effce46b038cb051c54da9.mp3
+kiriko/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/94/94762415daee024ebba2d2834b015dd98b16afcbd35d3822384257061ad96b6b.mp3
+kiriko/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/1a/1a0317d1d5f1ab8837cb60f4cf7e23f614703d5ed9d6e101815050217e552431.mp3
+kiriko/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/10/1090cc15ba98746d653f7c3d9979c57c18f4bcd92f0b70a65011eca2c0669479.mp3
+kiriko/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/6c/6cfa818265066158544725ce330a89daa42e5eeb436abddb0364188160bf57d4.mp3
+kiriko/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/b5/b58af0c24ce59ec9502f334fd268a7a9f259444b33398480d86a9867d64152fe.mp3
+kiriko/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/ad/ad1d980c4715f4ddcc16a7bfed663f6c03e060cf273df71cbb8717e197dadf7e.mp3
+kiriko/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/29/290a90c2de837d9f02da3a83b73a837f0a56946e3b0d8cd168a8b9c5c6445f7b.mp3
+kiriko/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/59/59518db3a1db0106ebd2a36ac827d38f56bca22ee8cb5dcd9222933a707b0c75.mp3
+kiriko/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/4f/4fe6cc1e8bcae48e6fc0d790b0ea1ba224f2ad2200401a01fb70e1df86a33c47.mp3
+lifeweaver/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/0c/0ccff2c489d6c9a431afd5f8cdc64d65edf1660a831d63203e0e0fb50b2926be.mp3
+lifeweaver/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/d4/d49ff6849fda537924562cd3bc9aa4178af1b568c36fb4f41ea9b8fed92ab1a8.mp3
+lifeweaver/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/d2/d2138d584fa5b79408f4e8d4837458fc08eae4e23ea8895b2108a882cd8bf804.mp3
+lifeweaver/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/53/531d7d2e1cc23ab04495c57f3450d37ba62aef48823a3d8eb6cf1f80a9f37e1a.mp3
+lifeweaver/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/75/75182547be56188e113d93909ba74ec2e63cfa860db92e82708776c046bdb735.mp3
+lifeweaver/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/fd/fd3059f86e990340cdb6f72220a45022e76f3243689475ea7d97435701238bb7.mp3
+lifeweaver/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/6d/6dc43de9bfb7631696b920a09fc1798e928fee4df3954e2a5d975346c7ba704d.mp3
+lifeweaver/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/f6/f6aa02f3a0561a164a8ae487d22a602d50a8a694297feac6d5d167379e070f2a.mp3
+lifeweaver/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/87/875e3e8792ea9ae5de6a23f3c6a0b6a4e065445d1d20960d4d106e28a9c0af5c.mp3
+lifeweaver/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/be/be143e8b732988f0244f18eabe77f0a6afe9ee818bb7398ca9086540eed56521.mp3
+lifeweaver/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/4e/4e506b3a909dbf83a4253a219d0cd707c9fc3b4decb1243a088a921606c2ef4b.mp3
+lifeweaver/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/9a/9a5c828fd393e42b28f8acc1d040452373a48fe836c3edb8ba19c6ce05e99023.mp3
+lucio/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/10/10540ab84633f48d41448208a987f1e5ff025ba26b3a74abba7bddb438aa59c5.mp3
+lucio/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/83/83c88f728ca0d3aa7c56201ba37ed111a4618bb097501a6d12b1bac0929d39b8.mp3
+lucio/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/a6/a6a93a8a5c2211ae1eb2e9f3da0c694af008de1aa35461728a8127ffc6c40ed3.mp3
+lucio/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/db/db7461dcd4885ed1e993603f815792257a53bcdd05eb9eacbfeb6a9bfaae6256.mp3
+lucio/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/63/63053760ec31730b6462eba338ed40efe0ac6efce80dd178c1be006986ea265e.mp3
+lucio/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/d8/d83f9b4a261499dd503d34ec3a1e70db43f0bbbbf25d07e903459adba85282ce.mp3
+lucio/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/82/825cdf56788a1b57aef8e1ae8aa31607d4086164a5e418d9165819cf64c22b7f.mp3
+lucio/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/a8/a8f91fec1024b21906cc16671501944d1306d2bc347644bdff7aa8a67da7da85.mp3
+lucio/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/5a/5a19f9ff9fd5f7ef19f42132b24079df597d42941fe90991efd3701552002b5b.mp3
+lucio/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/48/48b040246ab95807129609e0518f6d35214aea07a57759db500c06e473695d6d.mp3
+lucio/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/2e/2e7560997b1c0181a69ff8568f520d50da30b3b749636ebc5c0cdbba188c38db.mp3
+lucio/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/93/93f909123446a5f969830667787fa14ab7b9b38da688e82501424d348f7119c6.mp3
+mauga/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/7b/7b0afdce74892eff9bfe2a2f1d0b76394205ee60ddb80d875294177b5d3e9572.mp3
+mauga/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/c6/c6845a3dd0cb52169899daf57e11180c92b907b213b6b5579b7b126c76620c91.mp3
+mauga/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/1c/1cef35be5501aaeb546a3ab702d217ceb0c3bbd186e8fc154f8784e2e24e1a91.mp3
+mauga/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/f1/f18b32e40725a19f63de62f5ccc393391ef39433ee76a5d1ec7a56e3e7dd3581.mp3
+mauga/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/87/876d4b8c8eb18b95475cefac46865941ebce4266b395cc0056843182412db35f.mp3
+mauga/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/c2/c2e49dba8116785767b5ce3e8868609f6fd207baa2188e490669ac2e21d4487d.mp3
+mauga/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/03/0317e50d1aa3f9efd01bf16805d272a366992f04a0961fe10b2fb177ade41784.mp3
+mauga/rare2.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/7e/7ede7090d982f6762902f717b924ae242f034346011b6c0be3fa56501a4438bf.mp3
+mauga/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/48/488c73cf4c00109c4fd4e3b18d4ad233396d433bb466b2ad467814d24f597831.mp3
+mauga/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/4f/4fcfc113094503efcf954cd4338578a1ae5afd62dc868d28fb014dfb86043322.mp3
+mauga/special2.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/35/359ac35f6be4f6b886f226faafaf6cd12e8d3e598e36592ff5e33fdb6442b9ec.mp3
+mauga/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/56/5687db2f5e1e4f11f4a897e703f3d3626a060f8b91a8927b6d9db7822d4238ac.mp3
+mei/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/28/280e7a34525f7a81846f1859596187053c99337430588ef0feef824cabc8e12d.mp3
+mei/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/70/708cb561156e1122f731efe4e7994bdcb0e0cb05c83d8d48ab4a02a4e8d0fdf4.mp3
+mei/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/c5/c5eed60f928c5c051b09c6d31a66e7f468aa183f5c3203d5e2ae30b836af6a02.mp3
+mei/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/c0/c08f6ce1ce42b774d07e5ce9e37b28d2556e9d5068fca8a72ddeb719c61d929c.mp3
+mei/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/03/035d11f8a053affa04f2530721334f85dfa3817386fb879448c43eb27b5fec2e.mp3
+mei/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/4c/4cea1bfdab9be9c1b53101dac5e9e73113b31bf7151835fca9d720708f7dc135.mp3
+mei/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/87/87eef91dc9801f710cc39c88cc3dd25a46c47ed4e427ab524ee817822dbc6df2.mp3
+mei/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/22/22ecd318feb4eac961ceea28dc281a026e1b6c980db3f3b1135fb321e31d46b0.mp3
+mei/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/28/2859d2eb719dcca1b756fe5bef1cafa0c16cb22648fe03b6f704407190fb8c83.mp3
+mei/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/56/56a29773d148c3650428b1dae7c42bf6b5c8b7769ee4c417b88fb778efbe2d2a.mp3
+mei/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/91/91a1ebbf0602f537c77300b7a49eae7828b2f5179dc6a00a14ba6ed8fa567015.mp3
+mei/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/8c/8cd8cafc32421f2cbbc7718a908b9e357759904f611b5b1ce9cd675c15a1f16c.mp3
+mercy/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/d4/d4bef1e8b1382bdfe910fb3a087614b394e2a5587d008436ebff89845541627c.mp3
+mercy/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/c3/c3e130c47bc83f5271b9eced9abd0f74b6069b99f777eb5e0f97a5c7b35b6044.mp3
+mercy/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/e8/e86739ab7280ea950fb7b51709fdeed4b3463a3a61bc97a77d51e86467fef38d.mp3
+mercy/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/ed/ed761583a0a1cd3d460108fd63ec4c30c15e46f7f1cccd09219dce9184f92c6b.mp3
+mercy/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/ec/ec641f65ad554caccdf81c40b69f26d2afdf5ec1a1c912415e9d85780f81448f.mp3
+mercy/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/78/7892a6159fe5dda606f4ba67815358f385e8e907c18fc80c100ab8439a262129.mp3
+mercy/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/87/876f2280deb24ef379f0774e46c3782ab2655447e492d7999a3c562351cc197e.mp3
+mercy/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/05/05cbbef07ddccffec72bb7bcaa6458cd42f4f891c93ffa6d176e3c090bbef7d5.mp3
+mercy/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/4d/4d1457d46627a41bd1c96393293f555adb3802eeb4cf2d9f136499cfa054f38c.mp3
+mercy/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/03/03fd9728ced95f2f2c2a37f5555ff1b382becaa8d28846d9e8d588a84842144a.mp3
+mercy/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/43/4319e394e29529432f7d6a183501ddb82f332e3d4b881975f3db4724037b034e.mp3
+mercy/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/a3/a3ff563ed1359bf897689d21f1955882f18dce923a359c89fcdceb36140c58e3.mp3
+mizuki/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/36/366a167e915ed23ac95ea7d3992a4de43fc413b618cfe34b27aa7848f5bde7dd.mp3
+mizuki/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/a3/a3e713f8a1d65f47437a654e01c6889e2552993cef49642cebea7827b7f19d77.mp3
+mizuki/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/bc/bc65a91eae6a548f68d6860d1b6ab99bfbc874d04a2bcc8e85ed2b32416dec74.mp3
+mizuki/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/68/68345c725beaedba1cbb2d55b7d54004216f0625d98b6e486a33afeab168bf91.mp3
+mizuki/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/50/503c0283f71da00fc9042880361a50e832f8dc00608f738b3b69a112bf358ca1.mp3
+mizuki/common6.mp3	Match Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/d9/d9bfb4e33ed1e45eb8f8f4e141931a68a9d19f0e81a3db506a44ae7bcfc953e7.mp3
+mizuki/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/93/9347bd3491312389a38c1e433a6c85ae53e82870fdd7aaf4d19755dc7340518f.mp3
+mizuki/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/53/530beb8f6b8a9513d0d15bd2b6f7bc03d86069c4e4f4bb8baca7ebd4798067c9.mp3
+mizuki/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/42/42b4460a4065fbce6baa4baf09213daf65b0728eccd367686232ad559b7978c1.mp3
+mizuki/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/cd/cd37ddb2f2d42a0f906ba44cb9213b2deaa58b7561b981843fdbac928f2d4497.mp3
+mizuki/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/bb/bb8a7a162bf546b3a13aace6c6a8e544605ed3f567c5ce3672c30e801fe1ec3f.mp3
+mizuki/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/31/31d3b7078047bc0af7c40203da852072922ac3a93e2a2f7397de355abf70a037.mp3
+moira/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/9f/9f38bf9e9b0f6a638eb5de5a49197ecf198ce26bb10c9af40e612eb50515195d.mp3
+moira/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/0d/0dbcc9257b98c7d0cbefaa8650a9ae46bbea3df31a119f0dab86cf9e528ad322.mp3
+moira/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/90/90f158e369dd487a2025d589fd4e154ef8d2c19f99c1acd1bed9ef14ac1657ba.mp3
+moira/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/25/2500ee9d1cf9c91715d62865bfc17a5438c967b6282dced0e0f79d33f20f2967.mp3
+moira/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/8a/8aa5d2c462e0911af241d00951e649b1350a88e22aea32828ec17c828e4a1941.mp3
+moira/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/d1/d1f03ae926f0c2fd7d762a2f3e3a8e2f87f3504e7803aaf7fe026b24b506e527.mp3
+moira/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/d2/d2cdee92288f7cff2ecf14426f1abf1e057b80bc6d710f3ecf7ed5f6853649f9.mp3
+moira/rare2.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/8f/8fb64ec73cb6a855f31286dd93967854a48ab895d2ecdbf4c85553dcb623af85.mp3
+moira/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/be/be6b0652ad205502b23cbbd31819f93a921cb520ee84c207f049ba71711e8165.mp3
+moira/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/ad/adf63daee14206cdc6ac453fc606c48f07d3776543aa7342f58b739f159a3313.mp3
+moira/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/93/93d1365c6ac938c0b7cbdb938874de0f9e137b82d9378c418d6e049852c1e146.mp3
+moira/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/30/300724dffbfbc91f44fb4b3923b0481015946517327a6ec2c7b37fa167e4180c.mp3
+orisa/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/d9/d98f41698ac5b02a892b57dd0127ed90f4832a77c27c0effd6eb237450564ca0.mp3
+orisa/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/42/42610c75dd3e6832fb578093ee16c9ff3e1d47c236d02562250b77507da42598.mp3
+orisa/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/f4/f47e98e7226af17739342b1945a2903b5c8f114833b189029d0b064888a26b5e.mp3
+orisa/common4.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/93/9336e267d797285a77264bb7386bd70a77a2ecba6f556e61bdec152fc66ee3a0.mp3
+orisa/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/cf/cf41733351410836a96de670a1e2f98e284c234ab3f624f0d6c106afa3720402.mp3
+orisa/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/7b/7bacb9e3f39e6f4481a2a0c9df43b47a1b8317c34e8953951d92e48fe4f62e54.mp3
+orisa/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/22/227c4376754172c9313109403b73c5838afff16cbd9dcd6a4df032c8a354c05e.mp3
+orisa/rare2.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/e0/e0488f65e846548e65e140568d6f4ab72f3905dabdb81e9930299ffd73268591.mp3
+orisa/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/c0/c08cc13f98c7da8ff1a0603331ef6585307c618426dff0ede40692c3085cf771.mp3
+orisa/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/f4/f47cca6a6e881857794a31700499add8c1a9eb5a4def064debf8364c03905636.mp3
+orisa/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/1f/1f007617d860828be1f1579333f07941170a88ebec000bef3ce2c9714319a474.mp3
+orisa/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/0b/0b9fa8aebfe8b2acdc991b5f9a1d23e34a100f3c548d1dc9f59331b9cf38f3ae.mp3
+pharah/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/27/27d935b8c3393baf904c748f2504c4431dba01598c4654709f60a55f80399b4b.mp3
+pharah/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/f8/f87b367556aeed531826cdd196d1d5e4e46da621983cd6f72d99c424b8934ef8.mp3
+pharah/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/36/365302e4e3061bfdfad72990181318b5bdb23712248ccf721f32dcaedee420b6.mp3
+pharah/common4.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/38/38347a1fe9076f6c3dacac964eec8dfa3b0458ec91a48a6016749c590a7b8638.mp3
+pharah/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/4c/4c515e71bec25dbda57f7ed88831a68581a19a049135ba1aa0db604e6a7b1825.mp3
+pharah/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/76/764647a235987242cf2ad3d89f2467582f96cd39f3aae181f0191d40edc83520.mp3
+pharah/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/f4/f43b2024e19cfdff7b087de79d0497377db184e165d364051eecb1925ea748f5.mp3
+pharah/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/bb/bb76041ce3b0d2127e90c761b3bb244c75582aedf8e6fb207820443df8bf32c2.mp3
+pharah/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/86/865c61a6c2b7e1913517581c680c2730d34da1c47bc5eae83e6d517e5c70d038.mp3
+pharah/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/03/03b81fd060a17e96f2512918454e721dd9948faf834fbb62da266988f820f19b.mp3
+pharah/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/58/58294914d4c1f6342a65695638a7100527cfa34b5e1151e126dfb7f46c4381b7.mp3
+pharah/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/8e/8ecf01541d9a3588edd257b660645729a2f832ab7618fa446b52dfaa59d9c18a.mp3
+ramattra/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/f4/f4380faa83b0822df2960fea7ada76e83eaf9a932264da0243e569ef35801800.mp3
+ramattra/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/b9/b9f6efe41027267802849612610c831250102461fb527e9f751adaee46b1529a.mp3
+ramattra/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/39/390a830f02a3a3a945d3fd9812088c31d6134902bdec48e0577ffc7a9acbf6cb.mp3
+ramattra/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/1a/1a14a27c5026c91461b72c30482076295cf09bc358dcf97448240225fe3eab8a.mp3
+ramattra/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/ea/ea9c3ce1074e2ea468bc39cec144aaf2404c2b6c585045ccad25bedd91bb9bcc.mp3
+ramattra/common6.mp3	Match Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/e6/e6a55b462e9446b485e8f355b9c902e66b87dd7ae4b43bce15d0fa0e5360efae.mp3
+ramattra/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/e7/e7ca78cb5b62e927bd95acc9a6e1b1d3bade4af6950e96e7360f9bb2d200bcc3.mp3
+ramattra/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/36/360bf36d7818289d69df40252aab036aba9dc950d130a54625e4c6b69c72da75.mp3
+ramattra/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/8d/8d7a55e49ee216d0b5efa5253fb443588dd6a47442a1c108e0f244f64ae029d2.mp3
+ramattra/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/b8/b872ef73cf6a0ca14e366d0bff2e687af02ed9fd927bdfd654262316d6742270.mp3
+ramattra/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/df/df14710435ba758314b826b2c0a00a5c331544021d648eb3bb1951275df53750.mp3
+ramattra/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/46/46ea09c4375fdfd1f4cb3b7b17811939bf20e224f08ba60ebcd3dfcd6e3a5a31.mp3
+reaper/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/6c/6cfb2eb2976e79652d1cd9dc1700afaae1c9bb9b58d2468837e81f855a9f0148.mp3
+reaper/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/18/1890b01d54ca295041e524b66a6bcdec4acf5a3255d62854a9e207d3540ff049.mp3
+reaper/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/38/383c0b5b749c26310423a8dcadc0b0ce02a0d32bc72a1a1880dde5e082057524.mp3
+reaper/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/bf/bfe53b5c0672fc8ad26331285b1c096e9fb0ad9fca4acf168488ef64c43c7cff.mp3
+reaper/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/02/027c5663fb4ea9eda198a4e0b2b3e1b0e28084f157ad0036c539e87541fe075d.mp3
+reaper/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/9c/9c19db7826f88509251e1d4e8c57812e84b88a6b41541eb79d7b652e7be582dd.mp3
+reaper/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/7e/7e6864687a58bb0f32c54aa15a6c7304228c9e529d2fb312278878f18628fc95.mp3
+reaper/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/07/07679121b38974cb3908fc2684745b59ecd84f819087286ec62e7f8f30369f47.mp3
+reaper/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/b9/b9173401146d3c60a4d577e7fb1f7c69886b3147376780f7af1852ec4ff8e052.mp3
+reaper/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/22/222dfae6e20525d1c5cad4523a9807cf31f57cda7fc55280aba8b8eadb88c751.mp3
+reaper/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/74/74283f12067b9d7e44892c61cea233d66dcb7a8160b1df3de616d37ee0ef0761.mp3
+reaper/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/e7/e792ac18c3632aee58e4372964356504c7bc87df3462389a61b61ddc4670f5b3.mp3
+reinhardt/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/a5/a5e318ba4a9a6caff277342851ffebeedacb92278a2a582e6e7335d7058752fa.mp3
+reinhardt/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/05/050709cb993a831c15e85f0827f52756f56816de4fda8d39064a6b1bc36223dc.mp3
+reinhardt/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/64/64eb44657071cb8786c85e2848c50cb42308e0cbdf44a4ab752fb42f8baa38d2.mp3
+reinhardt/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/ee/ee4377bf32600a77c54d999916130930b5ae280106c7c76e23bdae9acb0e3c9c.mp3
+reinhardt/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/3c/3c92d714c940959d6a13bad5ae729ecf5ccfa453f53a0421446f9f00ee97f1a6.mp3
+reinhardt/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/5c/5c6b173e041ba00a7000178b7ff02824cbb1ab90521ba34dcd911db2c7f47666.mp3
+reinhardt/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/e4/e465706c4337e7ee2972122e5a501282d9a99757317827cdae3052b13d17da12.mp3
+reinhardt/rare2.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/d8/d8af16184a4dac17cd63dd9256e2c8b54c1748761ef24e8e6b14b4f55617a4e4.mp3
+reinhardt/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/a0/a0bfc23edad7c52a4bf466a628e63068d9005c25f172e586203d6fd9f19c7920.mp3
+reinhardt/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/32/328f8b49fb4b91835f119ade2be11c039e2409b4f85b6f340ad9ceded84d360f.mp3
+reinhardt/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/45/450342983fe9a31c5dc9d6d088d8f23064d0fdfa6e97a19bee1a8d07c7fb68a1.mp3
+reinhardt/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/d1/d1fc577884eee336dff8dd91451519f206040607aeeb624bf4fede66797dc2c9.mp3
+roadhog/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/73/73d8d9e090d692fc6a23052cbf6a2127e0544c4de13bb43f5366f66f0e05ca7e.mp3
+roadhog/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/fe/fe259f6140152a8a7a655bc2dcc36dc3ef216fdb623e68d3f4becab60ab4e6c0.mp3
+roadhog/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/46/469074fabb6b9d199b27878a42c57188866f675fe87265f56a46b739630a7648.mp3
+roadhog/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/c0/c0f28dfce60380ed601138e5df684f0c637d63661e92a4482e5e86031743e391.mp3
+roadhog/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/78/788ecd35c58925ff5b8a86d8d2784e54d94c7c7f850d803b5c9997a25b5aeb92.mp3
+roadhog/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/96/965df8a39050c09889a52434c1e1190117a32d009cefcd749dfa6ea85dcb34e2.mp3
+roadhog/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/94/94a1265049f1f73cabf05476397b8d5cf293050d1f5726e457ff475694bbdc83.mp3
+roadhog/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/fc/fc33df930ccd9c34da0f6f08a23401fa92a64c0a7e4a60ce1caf27304e22cc26.mp3
+roadhog/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/6d/6d891d5e600fd4816f3d9615f4da2a2eef96d680bc41e58936dc5a4a64c4388a.mp3
+roadhog/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/ef/ef9b56731a4bb20c9c06fc9c7ec6d6e2c69401c89f646cfa25eedf6ee6cc514e.mp3
+roadhog/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/1c/1cb0f6852dab6588ae9c1a596ff08dbf0f2a886d53a523d2ec9cdbb244da0815.mp3
+roadhog/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/f6/f69deaac11ed7b50325a85824da926a5515eec27ec639e061d4ad2a01d304c51.mp3
+shion/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/f0/f05b8e11212fc38b1a0a0f87fef6ac81535ba4eee987ac0eed8639d42fad911c.mp3
+shion/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/7d/7dcff08d02caeb93cdf00cf1764a7d1941401b7232d3409f137d6aed9149f534.mp3
+shion/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/a7/a70db47f97607f95cb91fd956e37d14c8f3ec9b460444de50a09d8d104b54cd6.mp3
+shion/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/7b/7b62c667fd297be108ab9ba2aec40e2238bf6adcccdf8e09d3a772878f4c29b7.mp3
+shion/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/f1/f1de0689186292132649a7e96d0116d7c6c23925c1733c86db68c2da34824756.mp3
+shion/common6.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/8f/8fcdbe58bb8516d0062720dcdd5af3cae8dda2584c32b46d9ad98597b62dceda.mp3
+shion/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/e2/e29ed4eb7fc21a10879b30444cc0d0737f5f7e2b43d95f2006fa1c421a6c8b6d.mp3
+shion/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/ea/eac5e4c9cdd14485d943465b67c474d234eb8cce181242e4309a0513953872e9.mp3
+shion/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/a9/a949a38efe79dc0e9d19a3c0ab0d716604cb6fdf3e34eca4ce112e23e8c079d3.mp3
+shion/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/cd/cd4e69bd09e68439510849ee0c8073282fe43ad75261df5e94c25d3658deede8.mp3
+shion/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/f7/f7eb20fb293e45cd50c4d509935b3097b559778ab5f2d69e66ddefd5cb014eb8.mp3
+shion/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/8e/8ed77d0e2061be3bb21b97b5b26a29294087c948efe314b0ec3d542b1c43abf1.mp3
+sierra/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/80/8062b99ebb69e9b660d10cb6d18e1a4eb9c29255961a229f392333723f7baed4.mp3
+sierra/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/69/69fa788afe3b23bcb42b4b6691d42d79e0b595fd0cfdb692172b00b8a5b985ae.mp3
+sierra/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/0e/0e19b0086fa0ec5947b96bdc30ae476afd568849d75fcef91148cfe18acfec22.mp3
+sierra/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/6a/6a37b270374ac19a4a5701c1764e0c1c9adc1120dd5fdda9eacd6880a111c695.mp3
+sierra/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/31/31f5d93671fca838b2af25a9961a13b636ab6e27aa1a2472b0d9c2b94d2bc4c5.mp3
+sierra/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/6a/6a5cbd42714837ac0307f08e7e44785f0d0dfcfaaed01bf52aed081195f5a684.mp3
+sierra/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/ee/eeee75a8405a3496f5c256e3cbd9262ff71d40e3fcb074b651da88ec3959b896.mp3
+sierra/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/43/4305731e7b6162dd0c230a3cc4b861e350d5077644f663d401ecd3b0418cea8f.mp3
+sierra/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/3f/3f21db5601aa05886e40ef13b749ff5ba3bb936eacc98f7480a3687eb6c73dab.mp3
+sierra/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/89/8935380ef7763f73fad63dca612d4fedf67b27e096531b86bda5a00093f94d99.mp3
+sierra/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/1e/1eef0558ccfaf674cfa42b6638e68b5c3a709b8ed40f8bf0630f70130f21ce01.mp3
+sierra/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/be/beb9bcdfd6d542c995ed2d4711647a28fb9c9be42631a94422f9d37a304a5e3c.mp3
+sigma/common1.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/b1/b1a9b49939e96169ffde55106d0194adf99a3c5c9386225a264e97311948e601.mp3
+sigma/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/56/56ac2ec7ca0509dc066d6c26ff032b9919d6d206d500baeb144608df07f7c257.mp3
+sigma/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/73/73479912cc7a413ba4d3ff0a445377483f1e9999aedcd53c53c6e2c9af135708.mp3
+sigma/common4.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/30/301c23c1c6dc9ece2b2187bbd478d78f82147a0f2098b303b958fbf8cc65fc48.mp3
+sigma/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/8c/8c08de0080436b64c1e20e07efbc5d48b690a9517747dcfa89a9d6d2e78d0ff6.mp3
+sigma/common6.mp3	Match Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/ee/ee0fbf5e3c3e8414e6b397eb272f6a15607f350f3dd943cc0bb6925fc30a997f.mp3
+sigma/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/f6/f6158feab6f63752a25c99f4615185d756b8d8f8d1c00f178aaade9ec9e51b04.mp3
+sigma/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/f4/f4af308c5362ed178b7ed46fd49485e9011c04a62b049efd48c675cd9395d40d.mp3
+sigma/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/af/af53e1c55579fa90aa7862cb0e95479a6cd78bddb12e2652bee3c1b4b1a5f877.mp3
+sigma/special1.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/ac/aca21106338cab52e3bccb14763fa3ba206a90569fb729d108da3f36e13cdcea.mp3
+sigma/special2.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/b1/b17722eb37aec3490b77380b12de23387f1c7d855b5cb5f0b3f87a7ece127ebb.mp3
+sigma/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/cd/cd5a9898e2748c06bf3880ca21645c86294ba118d276ef700523c477ac25f32f.mp3
+sojourn/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/9f/9fcef1fdbab8bd7ec832b5029b1443e6792bbdc0a0d0a2d01d74da0c620a478e.mp3
+sojourn/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/5d/5df583b5f3f05c5b5f8f9ba329f95a213eb2f1aac4082e2c51d5b642f2f1d92e.mp3
+sojourn/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/3b/3b16658e39b667a726e4ff48fdb9c22208005f23d78bb04ab50f0b729fca5cc9.mp3
+sojourn/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/71/71092bfac8a585d63d4a1ad87ec13cae7c09dd0ca34756a8ad49ba23c891a687.mp3
+sojourn/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/25/251fd016b0d196a9be702e0fbea0754ca9eb0b1bd2590646e86a3df8f7687a56.mp3
+sojourn/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/ef/efb2b083c698dbde0eca9ad43777149cef3e65f8f74d2a84d580cb5be84b4010.mp3
+sojourn/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/83/832a00cf6723735f068a97ff49902be69c539021470d740ae7fa7ad9a755fe4f.mp3
+sojourn/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/1e/1ea2bcde4cb27eaec2e57022935b4b064bce64abc6e9084515021435ffecdfa0.mp3
+sojourn/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/5a/5ae1e158749ea161f31a6d5ed4e86f75fa32002ef2cce486aa276cbdb6547bda.mp3
+sojourn/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/24/24816ab82a58b75af671e514e40bb99d8878d5fe5eb0c115c680ae5a745f35a9.mp3
+sojourn/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/bf/bf87ce284d545d7891da95b395c002b5837cc69611435ae4c5945d2e9c1208f2.mp3
+sojourn/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/23/238f42bfff3186765df1244b7145bdca5bd7ff11b22b5b0daabbe523ced91472.mp3
+soldier-76/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/c2/c27870f800a10340c464d13ea40580c2754f1e4a4bf4bc535718c2b808c6ad9c.mp3
+soldier-76/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/4b/4be18763c4d383a99fd2783bc18ec5ee97768830425c59e53122011d4063808a.mp3
+soldier-76/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/93/939f4a1d6277ab35f098c333f37837c9db2a6046ab9e4a4d37fd54e11b03663e.mp3
+soldier-76/common4.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/1f/1fa192b5905f1c610bdb66f7281dd91479fd92cbc2b21f510ebc87e4f99d8bc3.mp3
+soldier-76/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/95/95876cdf922fef7b25560839a391e945b22dccf0a9d41622e69f93fb4e0022cd.mp3
+soldier-76/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/7c/7cf557fa11c1df558d39823a9b056313fcce59c517004a6012b5a5332d4713a7.mp3
+soldier-76/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/f0/f02f8c579d75341dec4a1c31e13070433fbf851b7c1faef2fbffc555c4e5b967.mp3
+soldier-76/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/dd/dd94f0f3030bb0f74b7b46f8db67a18a57c5dffaa0799c0c404f860f55931d2d.mp3
+soldier-76/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/4d/4dcf9e8243186e63407467933d3e019443b9ada4deb128a5008ab013364037b1.mp3
+soldier-76/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/9a/9a6bc91a79e5b9c3a228a359b61cefaa58b44c5cde6ccf105da9afe1868ec06b.mp3
+soldier-76/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/34/348bb1b3515a8a4087401da1a5000f7d0a4c703fd66433e1f9b44cd29b19b123.mp3
+soldier-76/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/d3/d38a47509598e7ffcb28ad520c5c28d39f8dd35b2bcddd6d277892a963b079ba.mp3
+sombra/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/a5/a58f2b4fe990c2f8f7c11ca606b9ada5758bfd7e1ffc839cfe48f2201314a0b7.mp3
+sombra/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/8f/8ffb7d44fe2dabaefb7d8ec6c2be6c0eec444b3c71abf103c73f577557216d9f.mp3
+sombra/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/48/48248179a0bd3fa0e026e87b91c908ea0649779d9b2a78a9bc9256a7cf68594c.mp3
+sombra/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/51/51cb9d53eba3128cff0658cb12cd761922be65faeec67326385d71a1e627e218.mp3
+sombra/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/70/706b560a436d6fcb833ec3d7297e00381ec6b5f41cee0d209b89f345174972de.mp3
+sombra/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/5f/5f73756e02de4ff40e446219b333d7d88e5cc39c164feddc1ef0785a0ceacccc.mp3
+sombra/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/81/81c34c6ac0da1403380bbf35403b6c6a9149c3be27ea182c6510bea5abdbeae6.mp3
+sombra/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/ef/ef6650a55b5b1e3e7138984251aa99026994b514a23d33617eccb086aaa94dc5.mp3
+sombra/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/c1/c1580f7eb7eee95e049b0c04f8391eeed8b310c708f6cd404dab1d1982af05a1.mp3
+sombra/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/2e/2e1feda3aba6f8e045045e6331bf978836d9676933748e97f85f2dc8534d6a6a.mp3
+sombra/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/89/89591dcf1e5d149b75dc6d487fc739a13eccc2cb116b816400368d31bb27b172.mp3
+sombra/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/02/02822b47a17e4a401e43f375d902ecfb530900301ed2f827bc3af19a0f889c5b.mp3
+symmetra/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/1a/1abd3ad7de308bf34d8462f323faa3da26a89295cff9051ac95df03fe3f6ece8.mp3
+symmetra/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/f7/f7600e80f30afb845f0a798f8d9360dd72b99afb8ddf8b8bd73d67c7888b0551.mp3
+symmetra/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/2e/2e38f7787c8af6ece017fc94410fb208b0c9fe4d7a9efc7789e0283ad44f9eea.mp3
+symmetra/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/e9/e9d15f9a02afc28af5230df7b5197622fbac323be3b2fbb0ca2111e2d49fe39d.mp3
+symmetra/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/79/79c29dfb76308dbf7c9536fc5de5085eb79aec3edb8d309a4c607a97d57e5371.mp3
+symmetra/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/ad/ad40f84ceb2b468f7468c60caa34f9125d68f56c5c1ac4d60aae01dc2d76de73.mp3
+symmetra/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/6b/6be51b4e7b9c25d15118a7e702fd5b3d78006d9ffc2eee379ceee4cbab962036.mp3
+symmetra/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/86/86b2201fd4fd47dba034561b032f619e9de85d8e103c4697267bafa8410961db.mp3
+symmetra/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/d2/d216d0f9f1d131dbd45ea3403a7c085bd8fe1fbdd02b98315314e4ccfac4316f.mp3
+symmetra/special1.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/ee/ee339a56e80c2f9d53bd501625f89871a8e88c1ec6afccd960d8647ea97915c0.mp3
+symmetra/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/4e/4eaf7f5c271744370942a8267a5e9e247979b44282e5ba014225c7a32434720c.mp3
+symmetra/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/09/09d1af3ffabe0e82498a6caa43f4afd7414e98b6984492bd816247bdf25f699d.mp3
+torbjorn/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/33/33cd1440fa90730da06581c6e5d581ba0be4f1e6122bc6c0a3c06bed6fbacee0.mp3
+torbjorn/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/44/4453957c7f93664478d3e968c938be1e09ca15ee383848f07dda3be26b4b7f22.mp3
+torbjorn/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/46/46d9db64d347cd915697e664c066fa4373e5aaf53be1f6ae1982019ef65e25d8.mp3
+torbjorn/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/56/5667440eb7e808804c26412449f0db1f0c537b3770ec6c2c1bb53e3f84b7a220.mp3
+torbjorn/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/fb/fb01e77198f8aae82ff317d07fecd03eaefa122931411922a17a65c70a5abe83.mp3
+torbjorn/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/44/44b37fd1e459d360ee3b16f945a577f4966ed6af3d25babfbd4783f77be399d5.mp3
+torbjorn/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/51/51178baccb3a2d8b8d5da2e34a7d461effc8a72a74000c6ec7a18c0d64623e8e.mp3
+torbjorn/rare2.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/20/20f58946529675488d79978e75dd8c7a9e686968b9960d9a6153a4020f3b82a4.mp3
+torbjorn/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/c2/c20e493e7731719758e5451b3f010672641e6b81ab91a45ff6b9bceb566f6b08.mp3
+torbjorn/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/09/096cd9125bed94b9b791a3e01e3edd177716c1a5926b842288b3ff42e33a29c8.mp3
+torbjorn/special2.mp3	Ultimate	https://cdn.vlviewer.com/overwatch/audio/sha256/36/364f9d99fd0dbe47dd3ed01dda5c29baa59a5c2ba74405abb42e3ebbbac1bb65.mp3
+torbjorn/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/1c/1c7af991cdfabed8984862145e58dfe51cf06b15f445a438cd571c4143d7533d.mp3
+tracer/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/68/682e935f82db801bbf98dabe12d8712950faa7fbc8b60a23ccd0013b7eb0df09.mp3
+tracer/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/27/278164ad2d027b1a7d3ff37b4ff944a6f6a571121fdb27c54a1806a5d1fd1cd0.mp3
+tracer/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/a6/a698e4da4117f425f2e0ddd99f3ab6695d5c13cfec870e1d13bf7738ecfd6ea8.mp3
+tracer/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/75/755ceaa2714f913c5c96ca69b15e9979dbdaa126ac61fcec77cfdbff89f5c77a.mp3
+tracer/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/f8/f8e7d7dfb671c521e8ef412fb1ee8a9c2132c90c61f9ae24eeb6279864858f02.mp3
+tracer/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/ab/ab136805de54fb327d1f7f5419d09653fbc15e1f9a0ffc333a0435b69f49cc66.mp3
+tracer/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/ae/ae79f5ba36b76367ea77cf98f2077a9378fcc11ec243cc9c477acf9f5cccd9ca.mp3
+tracer/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/cb/cbfae203f60c1499b9325680922ca473e35e537d56adf29757680feabe4f7007.mp3
+tracer/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/a7/a7dc0fb5eac9209401245c32485819e0cfb89341ffb31e9dfb6e2edfacf49b20.mp3
+tracer/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/f5/f5d20a646197af6fac2bbef949c332b14a755d0365f4eb64c75155aea3a10b57.mp3
+tracer/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/b4/b4d6d82188185485750b157a9c0e6672e8866b37ee331353cc8b5bfcdf1975ad.mp3
+tracer/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/21/21598c09ea0e80d67430702d5153cc5adcc7790565da67163656e50cb38baf2d.mp3
+vendetta/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/b8/b8a73f8323a867fa9ea3c0762329f08f137af249e96cfac1f07d2a8a7e25bac6.mp3
+vendetta/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/29/29a2fafc4f6f6efe689731691d914b1b9799b164fb5980e1277c3351ed6fe2bb.mp3
+vendetta/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/15/1515fc4eef938d3c52111d4cec36613940793e9c9a4f4fd1d51a363a5f650d31.mp3
+vendetta/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/01/014f828583e7a71996b49bd49727df0be1820356f8ae5ec281b03a7d3ad8d2b1.mp3
+vendetta/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/fc/fc29375dd7e0705c03fd732d1254ad49ee6fcc8cfbfc84654f1206d931eaf4f2.mp3
+vendetta/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/f3/f3192af1dd95337645ee7fa8969f841014d72ad2b155cb3c811d80375ed28e1a.mp3
+vendetta/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/cd/cd89f3adc750ad7f5fd0f52371fdaa68066f2e3784299f14eb37d777261d2c73.mp3
+vendetta/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/a0/a041560f9d545fb4b38dceae3f5c944e02f09fdfb6b7186881cad93cdd1c1bff.mp3
+vendetta/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/ba/ba849b73fffe0c5f01271b765a009e36fb1b1e8d65ab1bc1c417679e1332c208.mp3
+vendetta/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/7d/7d2d299628b40cf053c83273dacc7d8b06d4445242ac5fdec102608636010f4d.mp3
+vendetta/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/4f/4f995338a4e074c6da75574394a48c8281ac043f4e121f1d2d9ab8cb7b4d5b7c.mp3
+vendetta/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/03/03cb886201204f214fa8db3db7c6287d36d22eee4a46e5ceba50c9562ae37761.mp3
+venture/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/5f/5fb17eb49bb2e50cd52ffbeda00b51c5321b058d0f1e5ab6e06f9e88b8a3dcbd.mp3
+venture/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/77/7754d868bab8482f923f41e5fe526dcec0e150f2675130414f3ca49d4782c585.mp3
+venture/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/5a/5a311e7dee186895888cd6693de0d9ce1391373b277a30cd072db763582cab50.mp3
+venture/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/c3/c3156b891a5070cd03b5d16ef277ef04271c592c0cd4055076cd6d4104606935.mp3
+venture/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/86/86ee94011d6042bd00a114aee60373e3a5c4d82b8615eaf1f1afaebadde4435b.mp3
+venture/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/d6/d6f4c66e92630040019c901728155d6dc6834a7b1a274c5c5173fd04341bd7d5.mp3
+venture/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/05/055fe95bcf22405a41cb831642bbda5d3e6b75639251ad874a557097b5f98f9b.mp3
+venture/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/e8/e8066af8f8a29e8d665f2aba9d3c27df4e86fd68a46c4605e9acb44c0c12b8fc.mp3
+venture/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/2f/2fa5f5a284f16055b2ad88cd61a2f40ad4cc8a1b705dac71d6962540777e404f.mp3
+venture/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/c5/c5f84d4ac644c5a41801d651d37ccba45fb262d1cad5e2b89ca8a23cb49186f1.mp3
+venture/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/c2/c2bb07c094d2783d6eb9dc48372e66a7e0b1fb8ffe77e767aae74492d27c56fb.mp3
+venture/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/8e/8e7d62c0405bef60a76d7c7a3d6a4905ef3d9293f24569ce66ff6089f624d5f5.mp3
+widowmaker/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/bc/bcdaf9cf8f32aee64185de9e0ea8fb87c33ba1c0cac8f6cdec6d6cef3be3cb4a.mp3
+widowmaker/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/43/433ec51c2422939e29ab52022fa292f0ac8b8cd4dec49d973280ab728e4a9734.mp3
+widowmaker/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/e3/e3e7f0253e730e6e928aa0fdb9027122eabf8005e6e5a985121ace09cb7bdeae.mp3
+widowmaker/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/10/105b8cc763950b7f240654f03468651ac9c6fa9d49cd2e4bbb63285b41960d29.mp3
+widowmaker/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/50/508090790f34f343fb50ecb5c63c9fc9024a473400230a6961ac7556311d6306.mp3
+widowmaker/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/2a/2a7eacb28dc137304d7f037a2daef8d5bfe3349c56bc11b3038055e38b9ed839.mp3
+widowmaker/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/08/08e8d37ffc4ffe6b584c52daf60d32302bb11955b2aaad26fab83efd666c4f89.mp3
+widowmaker/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/b9/b92cf480cbcfc03a80bf2aca4d58de5cf541e97cae05a3874d80fe490ef7cdd5.mp3
+widowmaker/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/68/68aa8c943605b63c9604a51c9f7f34dbfc5041cd0241dd242683919c3628d4d0.mp3
+widowmaker/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/ce/ce3f8aca791ccd05b2810308dcdfddf94b454f81b1c6a3d58fde02bd02d4210a.mp3
+widowmaker/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/c7/c79b50b0105082b3fcfc9b830729ca0f44b95d49101d69e7e0fa8ff844c9cd8d.mp3
+widowmaker/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/91/91e7e428f9f734a5cc22f9a001aaa2c5ea7e1830ebd54759f4407d0668d67105.mp3
+winston/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/07/07a7456368486cea5532361ea6624ec28f156efd9e5a57bd202842d04d4f243d.mp3
+winston/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/2b/2bb909c35673b4d4d6e48361dcf1a01f0e33fcb648e846e8e9d77248ed5c9391.mp3
+winston/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/d6/d6160b2744d8cd0b8736235cdb83f87e8c4fe508468d8c3fb4981523c3fa36a4.mp3
+winston/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/70/7089200ab21d2f865556a618c5b94940ebd4aa351da21ac9330b41e15db888cb.mp3
+winston/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/87/878bd65786599e863c6bd64e7b8fe3996c8890ff825f5359bf3031810781f8a1.mp3
+winston/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/96/96f82ab85e27d9e32cfc394d526a9e5d6c818316f0203fdbd387c76418168b3d.mp3
+winston/rare1.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/ea/ea4707d35414dc8c30799a0febefe1abbeb65aacc4955fa81cc3be77e99eec59.mp3
+winston/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/f1/f1eed37c2164950e8fd841de2b160f390ecbb1a65fb58916339123745eb5aeea.mp3
+winston/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/4b/4b8e3e6157ef3118ab204825a2685d4e87acded517106834ddad094917f9b4f8.mp3
+winston/special1.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/d2/d225e20bd73f819c8ebddd4a780992d7f1c85103a86ad69c38f7399d17a8e21b.mp3
+winston/special2.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/e7/e7f895e571c682f84ae01fa5a3ab1b915e3dc2392e3c05d8cd743e80076eba8c.mp3
+winston/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/3c/3cdcb68d0ad511d7ab2511fc1cb87c14d90808bf3bb3899246b57089f8dc8fea.mp3
+wrecking-ball/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/00/0039c056a5b6984453f29531e3a18c70c7238a1382bd234e40a9e1a9f45f505e.mp3
+wrecking-ball/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/a0/a033ca238ae6ede3b8cb1dd799185925367637cc8a77c3bb44d620bf929ac4b0.mp3
+wrecking-ball/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/df/dfb04dd0a1f6c7de076a79174e143bbf81ee6cf11bf29105b9e331e875723aa3.mp3
+wrecking-ball/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/10/10e1c135c4a343300c704e57d4f189252df2ab3acecb6a8d971da68dec544418.mp3
+wrecking-ball/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/e9/e9cff10218d8cd00fe8a1102954dcdced370728e20d885df5e5dec25291e8fd2.mp3
+wrecking-ball/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/15/1524431dda54f35975ce6d088f69061af8ea66109f592f50b7a1be322bec005b.mp3
+wrecking-ball/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/5e/5eb7a4e4de238133169719f762171e90ddaaf81a6d74e9f5959a1f2d29cc4dab.mp3
+wrecking-ball/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/91/912097ccb036fb390b851a2cb4b03b020e67a6e210add44887a3c45b61dc9fbc.mp3
+wrecking-ball/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/2c/2cae94091c0766dab4ef8ffa23b489737149bb9c18b9e17eca647c3a2d2a0e4f.mp3
+wrecking-ball/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/15/15edb4bd2507ad35db5229a1bbe0defbe729e463f2d2b37f6c2e3577fe2281e8.mp3
+wrecking-ball/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/96/96409cf273781adb106ae549e6a50323b362621040d8e97454de03c8e1e1330a.mp3
+wrecking-ball/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/04/04ead893083c1bc7cacc2b3fd0cab39a1a80518a0b56634a119e16845bb7c43b.mp3
+wuyang/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/de/de6ddf01f58bad98c564771428e0698d4b8833a775e8899b0bd2a2b33d3bcb04.mp3
+wuyang/common2.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/57/57f63de8757344ba3ef1688b3716275a45fc202fd89d5a2759320263fd7565e9.mp3
+wuyang/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/d1/d1bf646ead0ebc0ac35f196f6a854817c0ef9cf139d06592a4112446db6da76c.mp3
+wuyang/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/bc/bc472e9360b7b18e0011a8e6aa2142a1d5833e2d0407b609b84a5a686f50c2d2.mp3
+wuyang/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/fc/fc8a1e9d7bd80f44f949c872fb3664088889d8a79383a63cae950f822bc21f22.mp3
+wuyang/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/4a/4af9d672880747eebc658f768cb12e526c74f2b5d85eb9e3cd12498bce9aef60.mp3
+wuyang/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/0b/0bc271621792cf70d974729bffab4fa42672cf0bc147bb7ecf81b09943da5c9e.mp3
+wuyang/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/aa/aac94d03013ca8ea9e0569864953f67efc059308651e0fdce014672a2489b255.mp3
+wuyang/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/c8/c80c6d3fab8fbe337a0d2a5ebe61c869015aa61f01baf874cd0ec1ac57f7f043.mp3
+wuyang/special1.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/b5/b5ee20db980dc30cd5bc3ef263839a9390f822e6306fd9984e67f1ed924c0482.mp3
+wuyang/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/eb/ebf9a38e6214c57e0c9428dea13daebe8099053be149103b842d3090665594e1.mp3
+wuyang/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/be/bef09ee8d9b3cc27ac319f75494ef905c10fba6fa24f8f8764867adbfe090d16.mp3
+zarya/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/dc/dc87dd8684bab9e5fe10128731022dd18d322cdb7973590c86e8f508a2738004.mp3
+zarya/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/87/87ab3b6a7b153afdf8db5ef8ec7cb504a6da3dfe88e10fa283cc70c57d8d7ebb.mp3
+zarya/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/0b/0bf98e53178da846c65edc50ae55c22153d0e95f8249ba4583455add5124c30e.mp3
+zarya/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/9c/9cff216b4ebe30a6e1d1421eba4f6ea9c83f013eb6f2725f0dd09b8d7b719a77.mp3
+zarya/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/2d/2d7cb75cbd550ab5a012dbd98e23e533ee8a52ea54de776818a822694ffb76c4.mp3
+zarya/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/17/17183ba754955a8dae75124e89d72242abd1d241963530536f0a36c8afd724b2.mp3
+zarya/rare1.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/d4/d48a334cc70d169044f3a5924707e647723e61d0ae36e33c8bb05e4749f59bcc.mp3
+zarya/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/64/640d4dd748dbcb44ed1a42f863308bf52ff33d4c5df149070443abcb362cd026.mp3
+zarya/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/b8/b8b17b9c44b59de684fb2ec98898f7283239da7a955091f9f86fd49251da8d84.mp3
+zarya/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/a9/a9e95fc425440edeea6be1d7153ff5dae428a2482aa360a404e9b5df257a42d0.mp3
+zarya/special2.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/c9/c9549f3b0f92be20e648ab41027207f38c52a8a4f1bd554481e3be1c53102294.mp3
+zarya/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/84/847f3c30d46ca9472452bbce4c7e05709119857af8bc4dfc20093bbfbedb539f.mp3
+zenyatta/common1.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/17/173f76c27720094aec6a83f803de6bf7c4c9fd2ce04b01d73d9e82e3d63eda3a.mp3
+zenyatta/common2.mp3	Hero Select	https://cdn.vlviewer.com/overwatch/audio/sha256/bc/bcb2d49f17fb2ac115510316e4df42892a84e701a6a31ea2c75cf89488549d32.mp3
+zenyatta/common3.mp3	Hero Change	https://cdn.vlviewer.com/overwatch/audio/sha256/cc/cc8bdff7e8a64d4d44cac83e35e69f40548bca3efc35923bd840d64241fb7ae6.mp3
+zenyatta/common4.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/43/431336974b7b081f7a2fc45c27e93e26d1a99c18d9caced00bfc59e17bdde77f.mp3
+zenyatta/common5.mp3	Match Start Talk	https://cdn.vlviewer.com/overwatch/audio/sha256/18/18f20bbdc14e801fc50e2d34834dbb0334e71d2d97fb02b80f36483dd9dcb73d.mp3
+zenyatta/common6.mp3	On Fire	https://cdn.vlviewer.com/overwatch/audio/sha256/0a/0a5e4755903bb77a8447c8b227839d8b89cb5ebc48c17474cf6e7a5173be5140.mp3
+zenyatta/rare1.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/21/212a1b7e1d00543bcb7394a9b671082780cffb387774892d03f2c59cb597fe8c.mp3
+zenyatta/rare2.mp3	VL	https://cdn.vlviewer.com/overwatch/audio/sha256/df/df85509cb6e06d83c35d00d4ca70b77dcfec5726d8875f7fde0f7a8987571a92.mp3
+zenyatta/rare3.mp3	Voicelines	https://cdn.vlviewer.com/overwatch/audio/sha256/7c/7cb1fc90f98662b57d5edb85945bbbc4cdb3bff186abb96d4dbbf45af47bec7d.mp3
+zenyatta/special1.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/c4/c49696c28c48be4532ef1097d584a28ea44243e4385081b5c97959d9476e35f5.mp3
+zenyatta/special2.mp3	Ult	https://cdn.vlviewer.com/overwatch/audio/sha256/71/71c3a5750aa517912147f6b7198a27d63735dcfb60b2cf0ca414c11630fa3370.mp3
+zenyatta/special3.mp3	Elim	https://cdn.vlviewer.com/overwatch/audio/sha256/0a/0a24385d6b16bc96bec4a109019a44b02422c074f03551368a3adbc29ed79ade.mp3

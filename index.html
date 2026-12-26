@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>망겜 자판기 · 오버워치 영웅 추첨</title>
+<meta name="theme-color" content="#cde7ff">
+<meta name="description" content="2~6명의 역할별 오버워치 영웅 추첨과 개별 리롤">
+<link rel="icon" href="brand.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="heroes.js"></script><script defer src="updates.js"></script><script defer src="audio.js"></script><script defer src="voices.js"></script>
+<script defer src="core.js"></script><script defer src="player.js"></script><script defer src="app.js"></script><script defer src="editor.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none">
+<symbol id="tank" viewBox="0 0 100 100"><path d="M47 2 6 19v29c0 23 13 36 41 50zm6 0 41 17v29c0 23-13 36-41 50z"/></symbol>
+<symbol id="damage" viewBox="0 0 100 100"><path d="M4 40C4 19 13 2 17 2s13 17 13 38zm0 5h26v53H4zm33-5C37 19 46 2 50 2s13 17 13 38zm0 5h26v53H37zm33-5C70 19 79 2 83 2s13 17 13 38zm0 5h26v53H70z"/></symbol>
+<symbol id="support" viewBox="0 0 100 100"><path d="M33 3h34v30h30v34H67v30H33V67H3V33h30z"/></symbol>
+<symbol id="any" viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="10" d="M3 25H16C39 25 57 75 78 75H89M3 76H16C40 76 58 25 78 25H89M76 9l16 16-16 16m0 18 16 16-16 16"/></symbol>
+<symbol id="re" viewBox="0 0 100 100"><path d="M89 12v34L56 39l10-10A27 27 0 0 0 25 42H10C16 11 54 0 77 21zM11 88V54l33 7-10 10a27 27 0 0 0 41-13h15C84 89 46 100 23 79z"/></symbol>
+<symbol id="full" viewBox="0 0 100 100"><path fill="none" stroke="currentColor" stroke-width="10" d="M9 36V10h27m28 0h27v26m0 28v26H64m-28 0H9V64"/></symbol>
+<symbol id="sound" viewBox="0 0 100 100"><path d="M4 32h18L47 8v84L22 68H4z"/><path fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" d="M61 31q19 19 0 38M75 15q32 35 0 70"/></symbol>
+<symbol id="mute" viewBox="0 0 100 100"><path d="M4 32h18L47 8v84L22 68H4z"/><path stroke="currentColor" stroke-width="9" d="m60 34 30 32m0-32L60 66"/></symbol>
+<symbol id="dice" viewBox="0 0 100 100"><path fill-rule="evenodd" d="M3 66 38 14q3-5 9-5h29q6 0 9 6l11 20q2 4-1 10L61 91q-3 4-9 4H22q-6 0-8-5L3 73q-2-3 0-7zm30-1a7 7 0 1 0 .1 0zm16-19a7 7 0 1 0 .1 0zm16-19a7 7 0 1 0 .1 0z"/></symbol>
+<symbol id="skip" viewBox="0 0 100 100"><path d="M1 17h22l32 33-32 33H1l31-33zm42 0h22l32 33-32 33H43l31-33z"/></symbol>
+<symbol id="ok" viewBox="0 0 100 100"><circle cx="50" cy="50" r="43" fill="none" stroke="currentColor" stroke-width="6"/><path d="m28 50 15 15 29-31" fill="none" stroke="currentColor" stroke-width="9"/></symbol>
+<symbol id="team" viewBox="0 0 100 100"><circle cx="47" cy="32" r="20"/><circle cx="81" cy="36" r="13"/><path d="M10 86a37 30 0 0 1 74 0zM74 53Q97 54 99 80H90Q88 64 74 53"/></symbol>
+<symbol id="eq" viewBox="0 0 100 100"><path stroke="currentColor" stroke-width="9" d="M5 26h90M5 74h90"/><circle cx="32" cy="26" r="14"/><circle cx="68" cy="74" r="14"/></symbol>
+</svg>
+<main id="machine" data-mode="setup" data-count="3">
+<header>
+<div class="brand"><img src="brand.svg" alt=""><h1>망겜 자판기</h1><b>HERO ROULETTE</b></div>
+<div class="tools">
+<button id="muteBtn" aria-label="음소거" title="음소거"><svg><use href="#sound"/></svg></button>
+<input id="level" type="range" aria-label="전체 음량" value="75">
+<button id="settings" title="소리 설정" aria-label="소리 설정" aria-expanded="false"><svg><use href="#eq"/></svg></button>
+<i></i><button id="fullscreen" title="전체 화면" aria-label="전체 화면"><svg><use href="#full"/></svg></button>
+<div id="mixer" hidden><label>전체 음량<input type="range" id="allVol"></label><label>보이스<input type="range" id="voiceVol"></label><label>배경음악<input type="range" id="musicVol"></label></div>
+</div>
+</header>
+<nav id="counts" aria-label="참여 인원"></nav>
+<section id="board" aria-label="플레이어별 역할 선택"></section>
+<footer><button id="reset" class="plate"><span><svg><use href="#re"/></svg>초기화</span></button>
+<button id="action" class="plate primary"><span><svg><use href="#dice"/></svg>추첨 시작</span></button>
+<button id="manage" title="영웅 관리"><svg><use href="#team"/></svg>영웅 관리</button></footer>
+</main>
+<div id="msg" role="status" hidden></div><div id="live" role="status" class="sr"></div>
+<dialog id="editor"><div class="ed-head"><h2>영웅 관리</h2><b id="total"></b><button class="close" aria-label="닫기" autofocus>×</button></div>
+<div id="ed-list">
+<div class="row"><input type="search" id="search" aria-label="영웅 검색" placeholder="영웅 검색"><button id="add" class="orange">＋ 영웅 추가</button></div>
+<div id="grid"></div>
+<p>수정한 내용은 이 브라우저에 저장돼요. 모든 기기에 반영하려면 내보낸 파일로 사이트의 updates.js를 교체하세요.</p>
+<div class="row"><button id="export">수정본 내보내기</button><button id="about">자료 출처</button></div></div>
+<form id="form" hidden>
+<div class="row"><button type="button" id="back">목록</button><h3 id="title"></h3></div>
+<div class="inputs">
+<label>이름<input id="name" maxlength="14" required autocomplete="off"></label>
+<label>역할군<select id="role"><option value="tank">돌격</option><option value="damage">공격</option><option value="support">지원</option></select></label>
+<label>배경색<input id="color" type="color"></label></div>
+<label>얼굴 이미지<input id="face" type="file" accept="image/webp,image/png,image/jpeg"></label>
+<p>파일을 선택한 항목만 교체돼요. 새 영웅은 이미지와 음성 없이도 추첨할 수 있어요.</p>
+<div id="clips"></div>
+<div class="row"><button type="submit" class="orange">저장</button><button type="button" id="restore">변경 취소</button></div>
+<output id="note"></output></form>
+</dialog>
+<dialog id="credits"><div class="ed-head"><h2>자료 출처</h2><button class="close" aria-label="닫기">×</button></div>
+<p>망겜 자판기는 오버워치 팬을 위한 개인용 비공식 추첨 도구입니다.</p>
+<p><a href="https://overwatch.blizzard.com/ko-kr/heroes/" target="_blank" rel="noopener">오버워치 공식 영웅 명단과 초상화</a><br><a href="https://overwatch.fandom.com/wiki/Category:Overwatch_2_hero_icons" target="_blank" rel="noopener">Overwatch Wiki · 영웅 일러스트</a><br><a href="https://overwatch.vlviewer.com/" target="_blank" rel="noopener">Overwatch Voice Line Viewer · 영어판 음성</a></p>
+<p>Overwatch © Blizzard Entertainment, Inc.<br>영웅 이미지, 대사, 게임 사운드 등의 권리는 각각의 권리자에게 있습니다.</p>
+<p>Pretendard Black, Barlow Condensed ExtraBold Italic · SIL OFL 1.1</p></dialog>
+</body></html>

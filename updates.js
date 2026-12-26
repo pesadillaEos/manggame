@@ -1,0 +1,1 @@
+window.MACHINE_UPDATES = [];
